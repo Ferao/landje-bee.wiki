@@ -5,5 +5,5 @@ Welcome to the landje-bee wiki!
 - [Honing van het Landje Queen = Rozemarijn the eerste](https://github.com/Ferao/landje-bee/wiki/2024R08#honing-van-het-landje-queen--rozemarijn-the-eerste)
 
 ## 2025
-- [2025‐07 Laarweg] (https://github.com/Ferao/landje-bee/wiki/2025%E2%80%9007-Laarweg)
+- [2025‐07 Laarweg](https://github.com/Ferao/landje-bee/wiki/2025%E2%80%9007-Laarweg)
 - [2025‐07 Landje](https://github.com/Ferao/landje-bee/wiki/2025%E2%80%9007-Landje)
